@@ -31,13 +31,13 @@ It might be useful to think of the screens as being of 3 types:
 2. Chooser Screens - select an item you want to see such as a photo album or your message
 3. Activity Screen - perform an activity like watching your photo slide show 
 
-![A screenshot showing large buttons. text and a photo of a dog](https://github.com/AlwaysInMind/aim-web-app/tree/master/screenshots/photos.png)
+![A screenshot showing large buttons. text and a photo of a dog](https://github.com/AlwaysInMind/aim-web-app/blob/master/screenshots/photos.png)
 
 # Support Bar
 
 Extra features such as setting personalisation are available on the Support Bar. Normally hidden this can  be displayed at any time. It allows the supporter to make changes and more confident users may also? to use it to adjust they're own experience. The Always In Mind Demo shows the Support Bar when it is started. 
 
-![A screenshot showing the activities and support bar](https://github.com/AlwaysInMind/aim-web-app/tree/master/screenshots/actvities.png)
+![A screenshot showing the activities and support bar](https://github.com/AlwaysInMind/aim-web-app/blob/master/screenshots/actvities.png)
 
 # Basic operations
 
